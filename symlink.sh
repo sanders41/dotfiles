@@ -89,3 +89,14 @@ if test -f "$WEZTERM"; then
 fi
 
 ln -s "$HOME/dotfiles/wezterm/wezterm.lua" "$WEZTERM"
+
+
+# REAPER colortheme
+
+REAPER_COLORTHEME=$HOME/.config/REAPER/libSwell-user.colortheme
+
+if test -f "$REAPER_COLORTHEME"; then
+  mv "$REAPER_COLORTHEME" "$REAPER_COLORTHEME.backup"
+fi
+
+ln -s "$HOME/dotfiles/reaper/libSwell-user.colortheme" "$REAPER_COLORTHEME"
