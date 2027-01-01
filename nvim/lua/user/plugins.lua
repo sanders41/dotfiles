@@ -47,7 +47,6 @@ require("lazy").setup({
     lazy = false,
   },
   "rust-lang/rust.vim",
-  "akinsho/toggleterm.nvim",
   "mason-org/mason.nvim",
   "mason-org/mason-lspconfig.nvim",
   "L3MON4D3/LuaSnip",

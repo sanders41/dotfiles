@@ -42,7 +42,4 @@ keymap("n", "<leader><", ":BufferLineMovePrev<CR>", { desc = "Move the current t
 -- Git
 keymap("n", "<leader>gb", ":Git blame<CR>", { desc = "Show git blame" })
 
--- ToggleTerm
-keymap("n", "<C-\\>", ":ToggleTerm<CR>", { desc = "Toggle terminal buffer" })
-
 keymap ("n", "<leader><leader>w", ":w | source %<CR>", { desc = "Save and reload file" })
