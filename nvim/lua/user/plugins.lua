@@ -14,8 +14,6 @@ end
 vim.opt.rtp:prepend(lazypath)
 
 require("lazy").setup({
-  "nvim-lua/popup.nvim",
-  "nvim-lua/plenary.nvim", -- Used by a lot of plugins
   "neovim/nvim-lspconfig",
   "folke/tokyonight.nvim",
   "folke/trouble.nvim",
@@ -26,7 +24,7 @@ require("lazy").setup({
   },
   "nvim-tree/nvim-tree.lua",
   "lewis6991/gitsigns.nvim",
-  "hoob3rt/lualine.nvim",
+  "nvim-lualine/lualine.nvim",
   {'akinsho/bufferline.nvim', dependencies = 'nvim-tree/nvim-web-devicons'},
   "nvim-tree/nvim-web-devicons",
   "moll/vim-bbye",
@@ -39,7 +37,6 @@ require("lazy").setup({
   "ray-x/lsp_signature.nvim",
   "tpope/vim-fugitive",
   "mhartington/formatter.nvim",
-  "cespare/vim-toml",
   "nvim-telescope/telescope.nvim",
   { 'nvim-telescope/telescope-fzf-native.nvim', build = 'make' },
   {
@@ -52,21 +49,10 @@ require("lazy").setup({
   "L3MON4D3/LuaSnip",
   "saadparwaiz1/cmp_luasnip",
   "kylechui/nvim-surround",
-  {
-    "iamcco/markdown-preview.nvim",
-    cmd = { "MarkdownPreviewToggle", "MarkdownPreview", "MarkdownPreviewStop" },
-    build = "cd app && npm install && git restore .",
-    init = function()
-      vim.g.mkdp_filetypes = { "markdown" }
-    end,
-    ft = { "markdown" },
-  },
-  -- "sumneko/lua-language-server",
   "milisims/nvim-luaref",
   "rhysd/git-messenger.vim",
   "sindrets/diffview.nvim",
   "NoahTheDuke/vim-just",
-  -- "IndianBoy42/tree-sitter-just",
   "jinh0/eyeliner.nvim",
   "stevearc/conform.nvim",
   "mfussenegger/nvim-lint",
