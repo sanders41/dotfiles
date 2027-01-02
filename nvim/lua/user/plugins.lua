@@ -28,7 +28,7 @@ require("lazy").setup({
   "lewis6991/gitsigns.nvim",
   "hoob3rt/lualine.nvim",
   {'akinsho/bufferline.nvim', dependencies = 'nvim-tree/nvim-web-devicons'},
-  "kyazdani42/nvim-web-devicons",
+  "nvim-tree/nvim-web-devicons",
   "moll/vim-bbye",
   "hrsh7th/nvim-cmp",
   "hrsh7th/cmp-buffer",
